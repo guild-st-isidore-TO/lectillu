@@ -1,0 +1,48 @@
+{
+    "supportedLanguages": {
+        "lat": {
+            "label": "Latin",
+            "script": "latin"
+        },
+        "eng": {
+            "label": "English",
+            "script": "latin"
+        },
+        "fra": {
+            "label": "French",
+            "script": "latin"
+        },
+        "spa": {
+            "label": "Spanish",
+            "script": "latin"
+        },
+        "por": {
+            "label": "Portuguese",
+            "script": "latin"
+        },
+        "ita": {
+            "label": "Italian",
+            "script": "latin"
+        },
+        "deu": {
+            "label": "German",
+            "script": "latin"
+        },
+        "nld": {
+            "label": "Dutch",
+            "script": "latin"
+        },
+        "pol": {
+            "label": "Polish",
+            "script": "latin"
+        },
+        "tgl": {
+            "label": "Tagalog",
+            "script": "latin"
+        },
+        "vie": {
+            "label": "Vietnamese",
+            "script": "latin"
+        }
+    }
+}
